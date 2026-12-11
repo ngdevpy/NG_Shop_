@@ -16,5 +16,5 @@ window.NG_SHOP_CONFIG = {
     // { plataforma: "tiktok", nombre: "TIKTOK SECUNDARIO", usuario: "@usuario", enlace: "https://www.tiktok.com/@usuario" }
   ],
   googleMaps: "https://maps.app.goo.gl/JpqzTLr6hvkuA3Jr7",
-  whatsapp: "595994167238"
+  whatsapp: "595992214025"
 };
