@@ -1,7 +1,7 @@
 // NG SHOP - Configuración centralizada
 // Cambiá el número solamente acá si la tienda utiliza otro WhatsApp.
 document.documentElement.classList.add('motion-ready');
-const WHATSAPP = '595994167238';
+const WHATSAPP = '595992214025';
 
 document.querySelectorAll('a[data-message]').forEach(link => {
   const mensaje = link.dataset.message || 'Hola NG SHOP';
